@@ -3,7 +3,7 @@
 **Fan:** Operatsion tizimlar
 **Topshiriq:** 4-topshiriq (Erkin mavzu)
 **F.I.Sh:** MIyliboyev Og'abek
-**Guruh:** SRM002-2
+**Guruh:** SRM001-3
 **O'qituvchi:** Bekimmetova Durdona
 **Mavzu:** Mini shell (jarayonlar: `fork()`, `exec()`, `wait()`)
 
